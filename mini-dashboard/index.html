@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" >
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" >
+  <title>Mini Dashboard</title>
+  <link rel="stylesheet" href="style.css" >
+</head>
+<body>
+  <header>
+    <h1>Panel de Control</h1>
+     <div class="header-buttons">
+    <button id="darkModeBtn">Modo Oscuro</button>
+    <button id="logoutBtn">Cerrar sesión</button>
+    <button id="backToLandingBtn">🏠 Volver al Landing</button>
+  </div>
+  </header>
+  <button id="logoutBtn">Cerrar sesión</button>
+
+
+  <main class="dashboard">
+    <div class="widget card1">
+      <h3>Usuarios activos</h3>
+      <p id="usuarios">120</p>
+    </div>
+
+    <div class="widget card2">
+      <h3>Ventas hoy</h3>
+      <p id="ventas">$560</p>
+    </div>
+
+    <div class="widget card3">
+      <h3>Visitas</h3>
+      <p id="visitas">2,340</p>
+    </div>
+
+    <div class="widget card4">
+      <h3>Notificaciones</h3>
+      <p id="notificaciones">3 nuevas</p>
+    </div>
+    <section id="widgets" class="widgets-container">
+    <div class="widget" id="usuarios">Usuarios: 0</div>
+    <div class="widget" id="ventas">Ventas: $0</div>
+    <div class="widget" id="visitas">Visitas: 0</div>
+    <div class="widget" id="notificaciones">Notificaciones: 0</div>
+  </section>
+    <div class="widget card5">
+  <h3>Gráfico de ventas (últimos 6 días)</h3>
+  <canvas id="graficoVentas"></canvas>
+</div>
+    <section id="musica">
+  <div class="music-widget widget">
+    <h3>Mi Música (previews reales)</h3>
+    <form id="musicSearchForm" class="music-search" aria-label="Buscar música">
+      <input type="search" id="musicSearchInput" placeholder="Buscar canción o artista (ej: SM mc.7)" >
+      <button type="submit">Buscar</button>
+    </form>
+    <div id="musicResults" class="music-results" aria-live="polite"></div>
+  </div>
+    </section>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
